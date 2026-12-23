@@ -110,11 +110,5 @@ Q-learning demo:
 
 `tools/make_world.py` regenerates the world from `road.py`.
 
-## 🚧 Limitations and future work
-- Depends on simulator pose and a known road map
-- Traffic lights use map timing as well as camera colour
-- YOLO uses a pretrained model and may miss simple simulated shapes
-- Nav2 route navigation is not included
-
 ## 📄 License
 The package declares MIT. The optional YOLO feature uses Ultralytics, which is AGPL-3.0; review its terms before distributing.
