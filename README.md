@@ -111,4 +111,4 @@ Q-learning demo:
 `tools/make_world.py` regenerates the world from `road.py`.
 
 ## 📄 License
-The package declares MIT. The optional YOLO feature uses Ultralytics, which is AGPL-3.0; review its terms before distributing.
+The package declares MIT. The optional YOLO feature uses Ultralytics, which is AGPL-3.0; review its terms before distributng.
