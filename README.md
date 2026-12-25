@@ -7,14 +7,14 @@
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?logoColor=white)
 
-A rule-based autonomous driving simulation written in Python and NumPy. A small car with Ackermann steering drives a city road with traffic lights, other vehicles, pedestrians and obstacles.
+A rule-based autonomous driving simulation written in Python and NumPy. A small car with Ackermann steering drives a city road with traffic lights, other vehicles, pedestrians and obstacles..
 
-> Simulation only. The driver uses the simulator's pose data and a known road map. It is not intended for real vehicles.
+> Simulation only. The driver uses the simulator's pose data and a known road map. It is not intended for real vehicles..
 
 ## ✨ Features
 - **Sensor fusion:** 3D roof LiDAR, radar-style point clouds, depth camera and an 8-sensor 2D LiDAR ring
 - **Perception:** ground filtering, adaptive downsampling, clustering, multi-object tracking
-- **Planning:** 11 curved-arc candidates with vehicle footprint checks
+- **Planning:** 11 curved-arc candidates with vehicle footprint checks.
 - **Behaviour:** traffic lights, pedestrian yielding, junction yielding, time-to-collision and emergency braking
 - **Recovery:** reverse-and-rotate state machine
 
